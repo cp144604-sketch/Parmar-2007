@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Parmar AI</string>
+    <string name="tara_display_name">પરમાર</string>
+    <string name="tara_subtitle">તમારી પ્રેમાળ AI સખી</string>
+    <string name="cd_tara_avatar">પરમાર AI નો અવતાર</string>
+    <string name="cd_mic_button">અવાજથી વાત કરો</string>
+    <string name="cd_live_call_button">લાઈવ વોઈસ કૉલ મોડ</string>
+    <string name="cd_send_button">સંદેશ મોકલો</string>
+    <string name="cd_attach_photo">ફોટો ઉમેરો</string>
+    <string name="cd_voice_settings">અવાજ અને વ્યક્તિત્વ સેટિંગ્સ</string>
+    <string name="cd_chat_history">વાતચીતનો ઇતિહાસ</string>
+    <string name="cd_new_chat">નવી વાતચીત શરૂ કરો</string>
+    <string name="cd_replay_voice">પરમારના અવાજમાં સાંભળો</string>
+    <string name="cd_stop_speaking">અવાજ બંધ કરો</string>
+    <string name="cd_back">પાછા જાઓ</string>
+    <string name="input_placeholder">પરમારને કંઈક કહો અથવા લખો...</string>
+    <string name="status_listening">હું સાંભળી રહી છું... દિલથી બોલો</string>
+    <string name="status_thinking">પરમાર વિચારી રહી છે...</string>
+    <string name="status_speaking">પરમાર બોલી રહી છે...</string>
+    <string name="status_ready">તમારી વાત સાંભળવા તૈયાર છું</string>
+    <string name="mic_permission_rationale">પરમાર સાથે સીધી અવાજથી વાત કરવા માટે માઇક્રોફોનની મંજૂરી આપો.</string>
+    <string name="mic_permission_grant">મંજૂરી આપો</string>
+    <string name="live_mode_title">લાઈવ વોઈસ કૉલ</string>
+    <string name="live_mode_hint">બોલવા માટે માઇક પર ટૅપ કરો, અથવા પરમાર બોલતી હોય ત્યારે વચ્ચે ટોકી શકો છો</string>
+    <string name="history_title">વાતચીત અને લાગણીઓ</string>
+    <string name="history_empty">હજુ સુધી કોઈ વાતચીત સાચવેલી નથી. પરમાર સાથે વાત શરૂ કરો!</string>
+    <string name="settings_title">પરમારનો અવાજ અને સ્વભાવ</string>
+</resources>
